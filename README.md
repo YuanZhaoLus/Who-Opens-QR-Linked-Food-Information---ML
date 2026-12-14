@@ -15,4 +15,4 @@ The [JRC dataset](https://data.europa.eu/doi/10.2905/JRC.QRZ981R), [technical re
 
 ## Output files
 
-The final cell writes aggregate CSVs and PNGs to `/content/jrc_final_results/` and packages them in `JRC_assignment_results.zip` (a copy is supplied). No respondent-level records are included.
+The final cell writes aggregate CSVs and PNGs to `/content/jrc_final_results/` and packages them in `JRC_assignment_results.zip`. No respondent-level records are included.
