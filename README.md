@@ -4,7 +4,7 @@ This CRISP-DM assignment asks three questions about the JRC online food-choice e
 
 ## Data and reproducibility
 
-The [JRC dataset](https://data.europa.eu/doi/10.2905/JRC.QRZ981R), [technical report](https://publications.jrc.ec.europa.eu/repository/handle/JRC134602) and [authors' processing code](https://osf.io/2pykm/) document the experiment and exclusions. The notebook needs only the [original semicolon CSV](https://osf.io/download/enw7a/) (`Dataset_DFI_n3835_long.csv`). If the download fails, upload that file in Colab as `/content/jrc_original.csv` and rerun. The date-corrected comma export (`..._date_correct.csv`) has shifted columns and damaged decimals and is rejected by the hash check.
+The [JRC dataset](https://data.europa.eu/doi/10.2905/JRC.QRZ981R), [technical report](https://publications.jrc.ec.europa.eu/repository/handle/JRC134602) and [authors' processing code](https://osf.io/2pykm/) document the experiment and exclusions. The notebook needs only the [original semicolon CSV](https://osf.io/download/enw7a/) (`Dataset_DFI_n3835_long.csv`). If the download fails, upload that file in Colab as `/content/jrc_original.csv` and rerun. 
 
 ## Main results
 
